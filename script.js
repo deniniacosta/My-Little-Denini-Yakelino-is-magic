@@ -9,14 +9,6 @@ const frases = {
     "Denini: Ese es el nombre de mi banda de rock.",
     "Todos: Nos da igual."
   ],
-
-  Saminini: [
-    "Saminini: esto no me mola.",
-    "Saminini: por qué son todos de mexico y menores.",
-    "Saminini: ¿tienes algun defecto?",
-    "Saminini: MI MÁS PRECIADO SALTAMONTE.",
-    "Saminini: aaaaw, pequeño drogadicto."
-  ],
   Indiana: [
     "Indiana: Añojaseo",
     "Indiana: Clip Forzado",
@@ -37,7 +29,7 @@ const frases = {
     "Flan: Lo mejor que me han dicho",
     "Flan: Es kin",
     "Flan: Si ok",
-    "Flan: Eso sería erickcidio",
+    "Flan: Amo a Theo",
     "Todos: Nos da igual."
   ],
   Eri: [
@@ -50,8 +42,22 @@ const frases = {
   ],
   Theo: [
     "Theo: Sos el más wachin, haces puras wachineadas.",
+    "Theo: Amo a mi novio Flan.",
+    "Theo: Soy gay."
+  ],
+  Roth: [
+    "Roth: Le chupo todo menos la vida.",
+    "Roth: Mas solo que Adán en el dia de la madre.",
+    "Roth: Listo el pollo, pelado el gallo."
+  ],
+  Tomate: [
+  "Tomate: Amo a los gordos.",
+  "Tomate: Aster es el orgullo de la casa.",
+  "Tomate: /se va del grupo.",
+   "Tomate: Te adoptare."
   ],
 };
+
 
 function mostrarFrase(nombre) {
   const frasesAmigo = frases[nombre];
@@ -74,30 +80,10 @@ function cerrarLightbox() {
   document.getElementById('lightbox').classList.remove('active');
 }
 
-let indiceActual = 0;
-const track = document.getElementById('trackArte');
-const slides = document.querySelectorAll('.carrusel-slide');
-const totalSlides = slides.length;
 
-function moverCarrusel(direccion) {
-  indiceActual += direccion;
-  
-  if (indiceActual < 0) {
-    indiceActual = totalSlides - 1;
-  } else if (indiceActual >= totalSlides) {
-    indiceActual = 0;
-  }
-  
-  const desplazamiento = -indiceActual * 100;
-  track.style.transform = `translateX(${desplazamiento}%)`;
-}
 const etiquetas = [
   { nombre: "Denini", img: "Recursos/DeniRecursos/Deni!.jpeg", desc: "Denini" },
   { nombre: "Denini", img: "Recursos/DeniRecursos/Deni!2.jpg", desc: "Denini by Flan" },
-  { nombre: "Sälem", img: "Recursos/SamininiRecursos/Saminini!.jpg", desc: "Saminini" },
-  { nombre: "Sälem", img: "Recursos/SamininiRecursos/SamininiYDenini.jpg", desc: "Saminini y Denini" },
-  { nombre: "Sälem", img: "Recursos/SamininiRecursos/CanesitaSticker.png", desc: "Canesita!!" },
-  { nombre: "Sälem", img: "Recursos/SamininiRecursos/SamininiYDeniniSticker.png", desc: "SWEETOOTH!!" },
   { nombre: "Indi", img: "Recursos/IndiRecursos/Indi!.jpg", desc: "Indi" },
   { nombre: "Indi", img: "Recursos/IndiRecursos/IndiSticker.png", desc: "Indi uwu" },
   { nombre: "Indi", img: "Recursos/IndiRecursos/DeniYIndiSticker.png", desc: "Indi y Denini" },
@@ -159,3 +145,21 @@ if (document.readyState === 'loading') {
   agregarTooltips();
 }
 
+
+let indiceActual = 0;
+const track = document.getElementById('trackArte');
+const slides = document.querySelectorAll('.carrusel-slide');
+const totalSlides = slides.length;
+
+function moverCarrusel(direccion) {
+  indiceActual += direccion;
+  
+  if (indiceActual < 0) {
+    indiceActual = totalSlides - 1;
+  } else if (indiceActual >= totalSlides) {
+    indiceActual = 0;
+  }
+  
+  const desplazamiento = -indiceActual * 100;
+  track.style.transform = `translateX(${desplazamiento}%)`;
+}

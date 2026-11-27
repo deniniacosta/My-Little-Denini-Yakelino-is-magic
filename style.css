@@ -1,7 +1,35 @@
 body {
-  background: #abcbfe;
-  background-size: 400% 400%;
+  background-image: url('Recursos/Pastel Kawaii Desktop UI Collage.png');
   font-family: sans-serif; 
+  cursor: url("Recursos/cursor (Custom).png") 2 2, auto;
+}
+
+img, a {
+  cursor: url("Recursos/cursor-imagen (Custom).png") 2 2, pointer;
+}
+
+button {
+ cursor: url("Recursos/cursor-boton (Custom).png") 2 2, pointer;
+}
+
+.boton-imagen {
+    position: fixed;
+    top: 15px;
+    left: 730px;
+    z-index: 9999;
+    display: block;
+    width: 500px;
+    transition: transform 0.3s ease;
+}
+
+.boton-imagen img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.boton-imagen:hover {
+    transform: scale(1.1);
 }
 
 h1 {
@@ -54,8 +82,7 @@ label:hover {
 #pestaña8:checked ~ #contenido8,
 #pestaña9:checked ~ #contenido9,
 #pestaña10:checked ~ #contenido10,
-#pestaña11:checked ~ #contenido11,
-#pestaña13:checked ~ #contenido13
+#pestaña11:checked ~ #contenido11
 {
   display: block;
 }
@@ -92,7 +119,7 @@ label:hover {
   line-height: 1.5;
   list-style: none;
 }
-.azul-info, .deni-info, .indi-info, .flan-info, .eri-info, .saminini-info, .theo-info, .roth-info, .roman-info, .tomate-info, .soares-info, .patitas-info {
+.azul-info, .deni-info, .indi-info, .flan-info, .eri-info, .theo-info, .roth-info, .roman-info, .tomate-info, .soares-info, .patitas-info {
   font-family: 'Arial', sans-serif;
   background-color: #ced1ff;
   padding: 15px;
@@ -158,15 +185,6 @@ label:hover {
   height: 200px;
   object-fit: cover;
   margin-bottom:20px;
-  border-radius: 10px;
-  cursor: pointer;
-  transition: transform 0.3s;
-}
-
-.img-carrusel {
-  width: 400px;
-  height: 450px;
-  object-fit: cover;
   border-radius: 10px;
   cursor: pointer;
   transition: transform 0.3s;
@@ -290,6 +308,16 @@ label:hover {
   }
 }
 
+
+.img-carrusel {
+  width: 400px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
 .carrusel-wrapper {
   position: relative;
   max-width: 800px;
@@ -346,79 +374,27 @@ label:hover {
 .prev-btn { left: 10px; }
 .next-btn { right: 10px; }
 
-#contenedor-juegos {
-  display: flex;
-  flex-wrap: wrap;   /* permite que los juegos se acomoden en varias filas */
-  justify-content: center;
-  gap: 20px;
-}
-.juego-memoria, #tateti {
-  flex: 1 1 300px;   /* cada juego ocupa mínimo 300px y se adapta */
-  max-width: 400px;
+
+body, body * {
+    cursor: url("Recursos/cursor (Custom).png") 64 21, auto !important;
 }
 
-#tablero {
-  display: grid;
-  grid-template-columns: repeat(4, 120px); 
-  grid-template-rows: repeat(4, 160px);   
-  gap: 10px; 
-  justify-content: center; 
+img,
+.perfil-imagen img,
+.img-stickers,
+.img-galeria,
+.img-carrusel,
+.carrusel-slide img {
+    cursor: url("Recursos/cursor-imagen (Custom).png") 64 21, pointer !important;
 }
 
-.carta {
-  width: 120px;
-  height: 160px;
-  cursor: pointer;
+button,
+a,
+label,
+input,
+.tooltip-wrapper,
+.lightbox .close,
+.carrusel-btn {
+    cursor: url("Recursos/cursor-boton (Custom).png") 64 21, pointer !important;
 }
-
-.carta img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover; 
-  border-radius: 8px;
-}
-
-.carta-interior {
-  width: 100%;
-  height: 100%;
-  position: relative;
-  transform-style: preserve-3d;
-  transition: transform 0.5s;
-}
-
-.carta.volteada .carta-interior {
-  transform: rotateY(180deg);
-}
-
-.cara {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  backface-visibility: hidden;
-  border-radius: 15px;
-}
-
-.frente {
-  transform: rotateY(180deg);
-}
-
-.reverso {
- background: pink;
-}
-
-.reiniciar-btn {
- display: block;
-  background: white;
-  color: #abcbfe;
-  padding: 12px 30px;
-  border-radius: 25px;
-  margin: 20px auto 0;
-  text-align: center;
-  cursor: pointer;
-  font-weight: bold;
-  border: none;
-  font-size: 16px;
-  transition: all 0.3s;
-}
-
 
